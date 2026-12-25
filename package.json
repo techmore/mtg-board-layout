@@ -22,7 +22,7 @@
     "mtg-protocol": "file:./protocol",
     "react": "^19.3.0",
     "react-dom": "^19.3.0",
-    "react-router-dom": "^7.18.1",
+    "react-router-dom": "^7.18.5",
     "zustand": "^5.0.15"
   },
   "devDependencies": {
@@ -33,7 +33,7 @@
     "fake-indexeddb": "^6.2.5",
     "oxlint": "^1.87.0",
     "typescript": "~6.0.2",
-    "vite": "^8.3.5",
+    "vite": "^8.3.7",
     "vitest": "^4.1.12"
   }
 }
